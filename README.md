@@ -35,24 +35,24 @@ Software Engineer with **8+ years of experience** building cloud-based business 
 
 | Company | Role | Period |
 |---------|------|--------|
-| **UnityERP** | Senior Software Engineer | Mar 2024 – Present |
+| **UnityERP** | Senior Software Engineer | Jun 2024 – Present |
 | **[TechTrans](https://altqniah.sa)** | Full-Stack Web Developer | Sep 2023 – Nov 2026 |
 | **Smart Life Company** | Web & System Developer | Mar 2019 – May 2024 |
 | **Freelance** | Web Developer | Jul 2018 – Jan 2019 |
 | **Sana'a Government Office** | Web Developer | — |
 
 **UnityERP · current**
-- Lead the ERP development team and manage the ERP project
+- Lead the ERP development team, project planning, and module delivery
 - Build multi-tenant SaaS applications with Laravel
 - Design and develop REST APIs for web, mobile, and third-party integrations
 - Build Python integrations and AI agents
-- Manage Linux servers and Cloudflare DNS · remediate security vulnerabilities in applications
+- Administer Linux servers and Cloudflare DNS, ensuring uptime · eliminate security vulnerabilities
 
 **TechTrans**
 - Built and maintained multi-tenant SaaS applications with Laravel
-- Developed SPAs with Vue.js and Laravel backends
+- Developed SPAs with Vue.js and Laravel, enhancing interface speed
 - Designed and built REST APIs for web, mobile, and system integrations
-- Maintained CodeIgniter applications · collaborated with QA to test new features
+- Refactored CodeIgniter applications, improving stability · collaborated with QA to test features
 
 ---
 
@@ -62,14 +62,14 @@ Software Engineer with **8+ years of experience** building cloud-based business 
 [![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,jquery,vue,react&perline=8)](https://skillicons.dev)
 
 ### Backend
-[![Backend](https://skillicons.dev/icons?i=php,laravel,mysql,postgres&perline=6)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=php,laravel,py,fastapi,mysql,postgres&perline=6)](https://skillicons.dev)
 
-**Python** · **SQLite** · **Filament** · **Livewire** · **CodeIgniter** · **REST APIs** · **Multi-tenant SaaS** · **WordPress**
+**FastAPI** · **Python** · **SQLite** · **Filament** · **Livewire** · **CodeIgniter** · **REST APIs** · **Multi-tenant SaaS** · **WordPress**
 
 ### Infra & Tools
 [![Tools](https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&perline=5)](https://skillicons.dev)
 
-**Cloudflare DNS** · **Linux VPS** · **Agile** · **UML** · **Python AI agents** · **In-app Laravel chat assistants**
+**Pest** · **Cloudflare DNS** · **Linux VPS** · **Agile** · **UML** · **Python AI agents** · **In-app Laravel chat assistants**
 
 ---
 
