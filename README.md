@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Hi%2C+I%27m+Arafat+Thabet+%F0%9F%91%8B;Software+Engineer+%C2%B7+Laravel+%26+Vue.js)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&multiline=true&repeat=false&width=620&height=100&lines=Hi%2C+I%27m+Arafat+Thabet+%F0%9F%91%8B;Software+Engineer+%C2%B7+Laravel%2C+Vue.js+%26+Python)](https://git.io/typing-svg)
 
 **Sana'a, Yemen · Remote · [Portfolio](https://arafat-thabet.github.io/)**
 
@@ -14,20 +14,18 @@
 const arafat = {
     role: "Software Engineer",
     experience: "8+ years",
-    expertise: ["Laravel", "Multi-tenant SaaS", "Vue.js", "REST APIs", "CodeIgniter"],
+    expertise: ["Laravel", "Multi-tenant SaaS", "Vue.js", "REST APIs", "Python", "CodeIgniter"],
     education: "BSc Information Systems — Sana'a University (2017)",
-    currentFocus: "Cloud ERP, HR, and SaaS products",
+    currentFocus: "ERP leadership, SaaS platforms, and API integrations",
     passion: "Maintainable backends and production-ready releases"
 };
 ```
 
-Full-stack developer with **8+ years** building cloud business systems, multi-tenant Laravel SaaS, Vue.js applications, and REST APIs for web and mobile.
+Software Engineer with **8+ years of experience** building cloud-based business systems. I **lead ERP development teams** and build **multi-tenant SaaS** applications using **Laravel** and **Vue.js**, with **REST APIs** and **Python** integrations. Experienced in managing **cloud Linux servers** and **Cloudflare DNS**.
 
-I design and ship production web systems for ERP, HR, and SaaS products — from tenant-aware backends to Vue.js front ends and integration APIs.
-
-- 🔭 **TechTrans (altqniah.sa)** — multi-tenant Laravel SaaS, Vue.js SPAs, and integrations
+- 🔭 **UnityERP** — ERP team leadership, Laravel SaaS, REST APIs, Python AI agents, and Linux/Cloudflare operations
 - 🌱 Always improving **tenant isolation, APIs, and legacy CodeIgniter stability**
-- 💬 Ask me about **Laravel, Vue.js, ERP modules, and REST APIs**
+- 💬 Ask me about **Laravel, Vue.js, ERP modules, REST APIs, and Python integrations**
 - 📍 **Sana'a, Yemen** · available for **remote work**
 - 📄 **Resume:** [Arafat_Resume.pdf](https://arafat-thabet.github.io/assets/Arafat_Resume.pdf)
 
@@ -37,27 +35,41 @@ I design and ship production web systems for ERP, HR, and SaaS products — from
 
 | Company | Role | Period |
 |---------|------|--------|
-| **[TechTrans](https://altqniah.sa)** | Full-Stack Web Developer | Sep 2023 – Present |
+| **UnityERP** | Senior Software Engineer | Mar 2024 – Present |
+| **[TechTrans](https://altqniah.sa)** | Full-Stack Web Developer | Sep 2023 – Nov 2026 |
 | **Smart Life Company** | Web & System Developer | Mar 2019 – May 2024 |
 | **Freelance** | Web Developer | Jul 2018 – Jan 2019 |
 | **Sana'a Government Office** | Web Developer | — |
+
+**UnityERP · current**
+- Lead the ERP development team and manage the ERP project
+- Build multi-tenant SaaS applications with Laravel
+- Design and develop REST APIs for web, mobile, and third-party integrations
+- Build Python integrations and AI agents
+- Manage Linux servers and Cloudflare DNS · remediate security vulnerabilities in applications
+
+**TechTrans**
+- Built and maintained multi-tenant SaaS applications with Laravel
+- Developed SPAs with Vue.js and Laravel backends
+- Designed and built REST APIs for web, mobile, and system integrations
+- Maintained CodeIgniter applications · collaborated with QA to test new features
 
 ---
 
 ## Tech Stack
 
 ### Frontend
-[![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,js,vue&perline=5)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,jquery,vue,react&perline=8)](https://skillicons.dev)
 
 ### Backend
-[![Backend](https://skillicons.dev/icons?i=php,laravel,mysql&perline=5)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=php,laravel,mysql,postgres&perline=6)](https://skillicons.dev)
 
-**Filament** · **Livewire** · **CodeIgniter** · **REST APIs** · **Multi-tenant SaaS** · **WordPress**
+**Python** · **SQLite** · **Filament** · **Livewire** · **CodeIgniter** · **REST APIs** · **Multi-tenant SaaS** · **WordPress**
 
-### Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode&perline=4)](https://skillicons.dev)
+### Infra & Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&perline=5)](https://skillicons.dev)
 
-**Agile** · **Testing** · **In-app Laravel chat assistants**
+**Cloudflare DNS** · **Linux VPS** · **Agile** · **UML** · **Python AI agents** · **In-app Laravel chat assistants**
 
 ---
 
@@ -103,7 +115,7 @@ Screenshots: **[arafat-thabet.github.io](https://arafat-thabet.github.io/#work)*
 
 **B.Sc. Information Systems** — Sana'a University · graduated 2017
 
-Arabic (native) · English (professional working proficiency)
+Arabic (native) · English (very good)
 
 ---
 
